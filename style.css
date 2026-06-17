@@ -1,15 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Cute+Font&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
+
 *{
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
+img{
+    max-width: 100%;
+    height: auto;
+}
+
 body{
     margin:0;
-    font-family:'Pretendard', sans-serif;
+    font-family:'Cute Font', cursive;
+    font-weight: 400;
+    font-style: normal;
     background:#f8fafc;
     color: white;
 }
+
+
 
 
 
@@ -53,6 +65,7 @@ nav ul li a:hover{
     font-size:40px;
     font-weight:800;
     color:#E8007C;
+    font-family:'Hi Melody', cursive;
 }
 
 .hero{
@@ -131,7 +144,8 @@ background: linear-gradient(90deg, rgba(253, 157, 229, 1) 0%, rgba(254, 139, 199
 
 section{
     background-color: white;
-    width: 1300px;
+    width: 100%;
+    max-width: 1300px;
     margin: 60px auto;
     padding: 40px;
     box-sizing: border-box;
@@ -173,6 +187,9 @@ footer{
     border: 1px solid #ececec;
     border-radius: 18px;
     padding: 20px;
+    min-width: 250px;
+    max-width: 300px;
+    width: calc((100% - 60px) / 4);
     transition: box-shadow 0.3s, transform 0.3s;
 }
 
@@ -224,8 +241,8 @@ footer{
 .portfolio-grid{
     display: flex;
     gap: 20px;
-    justify-content: space-between;
-    flex-wrap: nowrap;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
 .contact-form label{
@@ -328,9 +345,11 @@ footer{
 }
 
 #category{
-    width: 1300px;
+    max-width: 1300px;
+    width: 100%;
     margin: 60px auto;
     padding: 40px;
+    
 }
 
 #category p{
@@ -353,6 +372,54 @@ footer{
     padding: 12px 20px;
     border-radius: 30px;
     font-weight: bold;
+}
+
+*:not(.logo){
+    font-family: 'Jua', sans-serif;
+}
+
+@media (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav ul{
+        position: static;
+        transform: none;
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero{
+        flex-direction: column;
+        height: auto;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .hero-text,
+    .hero-image{
+        width: 100%;
+    }
+
+    .portfolio-grid{
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .contact-form{
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .card{
+        width: 100%;
+        max-width: 350px;
+    }
 }
 
 
